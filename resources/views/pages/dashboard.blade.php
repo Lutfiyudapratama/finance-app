@@ -1,4 +1,5 @@
-@include('pages.navbar')
+@include('components.navbar')
+@include('components.sidebar')
 
 <!DOCTYPE html>
 <html lang="en">
@@ -9,14 +10,29 @@
     <meta http-equiv="X-UA-Compatible" content="ie=edge">
     <title>Dashboard</title>
     <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+
+        .fade-in-animation {
+            animation: fadeIn 0.8s ease-in forwards;
+        }
+    </style>
 </head>
 
 <body class="bg-gray-100 dark:bg-gray-900">
-    <div class="container mx-auto px-4 py-8">
+    <div class="max-w-6xl mx-auto px-3 py-6 pt-20 ml-0 sm:ml-64 fade-in-animation">
         <!-- Card Total Saldo -->
-        <div class="bg-white dark:bg-gray-800 rounded-lg shadow-md p-6 mb-6">
-            <h2 class="text-xl font-semibold text-gray-800 dark:text-gray-200 mb-2">Total Saldo</h2>
-            <p class="text-3xl font-bold text-green-600 dark:text-green-400">Rp 5.000.000</p>
+        <div class="bg-white dark:bg-gray-800 rounded-lg shadow-md p-4 mb-4">
+            <h2 class="text-lg font-semibold text-gray-800 dark:text-gray-200 mb-2">Total Saldo</h2>
+            <p class="text-2xl font-bold text-green-600 dark:text-green-400">Rp 5.000.000</p>
         </div>
 
         <!-- Button Tambah Transaksi -->
