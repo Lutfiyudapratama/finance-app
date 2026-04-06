@@ -17,6 +17,12 @@ Route::get('/home', function () {
 Route::get('/dashboard', function () {
     return view('pages.dashboard');
 });
+Route::get('/transaction/create', function () {
+    return view('pages.transaksicreate');
+});
+Route::get('/transaction/edit/{id}', function ($id) {
+    return view('pages.edittransaksi', ['id' => $id]);
+});
 
 
 
